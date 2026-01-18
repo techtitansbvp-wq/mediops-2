@@ -1,6 +1,6 @@
 import { 
   users, pharmacies, customers, products, orders, orderItems, userRoles,
-  type User, type InsertUser, type UpsertUser,
+  type User, type UpsertUser,
   type Pharmacy, type InsertPharmacy,
   type Customer, type InsertCustomer,
   type Product, type InsertProduct,

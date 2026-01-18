@@ -6,8 +6,9 @@ import { Button } from "@/components/ui/button";
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Activity, Loader2 } from "lucide-react";
+import { Loader2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import logoImg from "@assets/socialsight-ai-570b81fc-14e3-4363-a5ad-b85724feb426_1768744512939.png";
 
 export default function Onboarding() {
   const { mutate, isPending } = useCreatePharmacy();
@@ -40,8 +41,8 @@ export default function Onboarding() {
     <div className="min-h-screen bg-slate-50 flex items-center justify-center p-4">
       <div className="max-w-lg w-full animate-in fade-in zoom-in duration-500">
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-primary/10 text-primary mb-4">
-            <Activity className="w-6 h-6" />
+          <div className="inline-flex items-center justify-center mb-4">
+            <img src={logoImg} alt="MediOps Logo" className="h-12 w-auto" />
           </div>
           <h1 className="font-display text-3xl font-bold text-slate-900">Setup your Pharmacy</h1>
           <p className="text-slate-500 mt-2">Enter your business details to get started with MediOps.</p>
