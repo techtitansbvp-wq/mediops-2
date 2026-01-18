@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, CheckCircle2, ShieldCheck, Activity, LineChart } from "lucide-react";
+import logoImg from "@assets/socialsight-ai-570b81fc-14e3-4363-a5ad-b85724feb426_1768744512939.png";
 
 export default function Landing() {
   const features = [
@@ -27,10 +28,7 @@ export default function Landing() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between h-16 items-center">
             <div className="flex items-center gap-2">
-              <div className="bg-primary/10 p-2 rounded-lg">
-                <Activity className="h-6 w-6 text-primary" />
-              </div>
-              <span className="font-display font-bold text-xl text-slate-900">MediOps</span>
+              <img src={logoImg} alt="MediOps Logo" className="h-10 w-auto" />
             </div>
             <div className="flex items-center gap-4">
               <a href="/api/login">
@@ -147,8 +145,7 @@ export default function Landing() {
       <footer className="bg-slate-900 text-slate-300 py-12 border-t border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
-            <Activity className="h-6 w-6 text-primary" />
-            <span className="font-display font-bold text-xl text-white">MediOps</span>
+            <img src={logoImg} alt="MediOps Logo" className="h-8 w-auto brightness-0 invert" />
           </div>
           <div className="flex gap-8 text-sm font-medium">
             <a href="#" className="hover:text-white transition-colors">Privacy</a>

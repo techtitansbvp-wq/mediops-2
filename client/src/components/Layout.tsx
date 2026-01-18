@@ -1,6 +1,7 @@
 import { Link, useLocation } from "wouter";
 import { useAuth } from "@/hooks/use-auth";
 import { useMyPharmacy } from "@/hooks/use-pharmacy";
+import logoImg from "@assets/socialsight-ai-570b81fc-14e3-4363-a5ad-b85724feb426_1768744512939.png";
 import {
   LayoutDashboard,
   Users,
@@ -31,13 +32,10 @@ export function Layout({ children }: { children: React.ReactNode }) {
   const SidebarContent = () => (
     <div className="flex flex-col h-full bg-slate-900 text-white">
       <div className="p-6 border-b border-slate-800">
-        <div className="flex items-center gap-3">
-          <div className="bg-primary/20 p-2 rounded-lg">
-            <Pill className="h-6 w-6 text-primary-foreground" />
-          </div>
+        <div className="flex flex-col gap-4">
+          <img src={logoImg} alt="MediOps Logo" className="h-10 w-auto self-start" />
           <div>
-            <h1 className="font-bold text-lg font-display tracking-wide">MediOps</h1>
-            <p className="text-xs text-slate-400 truncate max-w-[140px]">{pharmacy?.name}</p>
+            <p className="text-xs text-slate-400 truncate max-w-[180px] font-medium uppercase tracking-wider">{pharmacy?.name}</p>
           </div>
         </div>
       </div>
@@ -117,7 +115,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
             <Button variant="ghost" size="icon" onClick={() => setIsMobileOpen(true)}>
               <Menu className="h-6 w-6" />
             </Button>
-            <span className="font-display font-bold text-lg text-slate-900">MediOps</span>
+            <img src={logoImg} alt="MediOps Logo" className="h-8 w-auto" />
           </div>
           <div className="ml-auto flex items-center gap-4">
              {/* Add global search or notifications here if needed */}
