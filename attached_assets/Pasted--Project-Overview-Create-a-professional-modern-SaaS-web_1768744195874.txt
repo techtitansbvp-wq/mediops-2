@@ -1,0 +1,74 @@
+## Project Overview
+Create a professional, modern SaaS web app named **MediOps** — a hyperlocal pharmacy support platform. The UI should be clean, trust-worthy, mobile-responsive, and designed for non-technical pharmacy owners and care coordinators.
+
+## Frontend Requirements
+
+### 1. Landing Page
+• Hero section with tagline: “Hyperlocal Pharmacy Support Platform — Simplify your pharmacy operations.”  
+• High-quality SVG/illustrations about pharmacy workflow support.  
+• Feature sections:
+  - Pharmacy Dashboard (orders, reminders, inventory insights)
+  - Patient Care & Engagement
+  - Analytics & Reporting
+  - Multi-user access (staff roles)
+• Testimonials section.
+• Pricing section with 3 tiers: Free, Growth, Enterprise.
+• Footer with links: About, Docs, Contact, Privacy, Terms.
+
+### 2. Auth & User Flow
+• Sign-Up page with:
+  - Email, Password, Confirm Password
+  - Social login (Google, Microsoft)
+  - “Sign up as Pharmacy Owner / Staff”
+• Login page styled professionally with error handling.
+• Password reset / forgot password screens.
+• Onboarding wizard after first login to collect basic pharmacy info.
+
+### 3. Dashboard & UX
+• Sidebar navigation (Dashboard, Customers, Orders, Inventory, Reports, Settings).
+• Customers page with searchable table, filters, add/Edit customer modals.
+• Orders page (list, status labels, edit).
+• Inventory page (stock levels, low stock alerts).
+• Notifications & user profile menu.
+
+### 4. UI Style Guide
+• Use modern, accessible colors with good contrast.
+• Smooth animations/transitions.
+• Consistent spacing, typography, and icons.
+• Component library: React + Tailwind CSS (or styled equivalent).
+
+## Backend Requirements
+
+### 5. Database & Auth
+• User auth with JWT + refresh tokens.
+• Roles/permissions: Admin, Staff.
+• Database schema: Users, Pharmacies, Customers, Orders, Inventory.
+
+### 6. REST API Endpoints
+• Auth: /api/auth/signup, /api/auth/login, /api/auth/refresh, /api/auth/reset  
+• Customers: CRUD endpoints  
+• Orders: CRUD and status updates  
+• Inventory: CRUD and stock alerts  
+• Dashboard: Summary endpoints (customer count, order stats, stock alerts)
+
+### 7. Security & Best Practices
+• Input validation and sanitization.
+• Rate limiting on API.
+• CSRF/XSS protection.
+
+## Code & Files
+• Output file structure with clear folder separation (frontend, backend, routes, services, models).  
+• Written in **TypeScript** if possible.  
+• Add sample tests (auth, customers).
+
+## Deploy Setup
+• Include deployment config for GitHub Actions to Vercel (frontend) + backend host.  
+• Environment config strategy (.env.local).
+
+## Style & UX
+• All pages professional SaaS vibe, focus on usability and clarity.
+• Use semantic naming, reusable components.
+
+## Additional
+• Include comments where necessary.
+• Provide a README with setup commands.
